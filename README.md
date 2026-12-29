@@ -79,6 +79,7 @@ A curated list of awesome GitHub tools, libraries, resources, and shiny things.
 + [CoderStats](https://coderstats.net/) - View statistics for GitHub users and organizations.
 + [Pull Request Badge](https://pullrequestbadge.com/) Programatically insert badges in your pull request descriptions and then link them to anything.
 + [gh-star-history](https://github.com/ykdojo/gh-star-history) - Visualize and compare GitHub star history as interactive charts.
++ [trendingrepo.net](https://trendingrepo.net) - GitHub repositories ranked by stars gained today, this week, this month and this year, with star history, an archive of past rankings and README badges.
 + [Starboard](https://starboard.codevetter.com) - Discover relevant open-source repositories using project context, hybrid search, and inspectable repository evidence.
 + [GitDiagram](https://gitdiagram.com) - Replace "hub" with "diagram" in any GitHub URL to get an interactive architecture diagram of the repository.
 + [Manifest API Bot](https://github.com/apps/manifest-api-bot) - GitHub App that watches the third-party APIs your code calls and opens a pull request with the fix when one of them changes.
